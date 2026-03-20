@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO Agent Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="dashboard">
+
+    <!-- Top Stats Cards -->
+    <section class="stats-row">
+      <div class="stat-card">
+        <span class="stat-label">TODAY'S COST</span>
+        <span class="stat-value">$0.47</span>
+        <span class="stat-sub">5 agent runs</span>
+        <span class="stat-change down">&#9660; 12% vs yesterday</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">MONTHLY SPEND</span>
+        <span class="stat-value">$23.84</span>
+        <span class="stat-sub">of $100.00 budget</span>
+        <span class="stat-change positive">$76.16 remaining</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">TASKS COMPLETED</span>
+        <span class="stat-value">142</span>
+        <span class="stat-sub">this month</span>
+        <span class="stat-change up">&#9650; 23% vs last month</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">PENDING APPROVALS</span>
+        <span class="stat-value warning">2</span>
+        <span class="stat-sub">awaiting review</span>
+        <span class="stat-change warn">&#9888; Action needed</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">SEO SCORE</span>
+        <span class="stat-value green">87</span>
+        <span class="stat-sub">/ 100</span>
+        <span class="stat-change up">&#9650; 4 pts this week</span>
+      </div>
+    </section>
+
+    <!-- Agent Cards -->
+    <section class="agents-grid">
+      <div class="agent-card">
+        <div class="agent-cost">$3.42/mo</div>
+        <div class="agent-icon">&#128273;</div>
+        <div class="agent-name">KEYWORD RESEARCHER</div>
+        <div class="agent-status completed">&#9679; Completed</div>
+        <div class="agent-time">Last: 6:00 AM today</div>
+      </div>
+      <div class="agent-card">
+        <div class="agent-cost">$2.18/mo</div>
+        <div class="agent-icon">&#128202;</div>
+        <div class="agent-name">RANK TRACKER</div>
+        <div class="agent-status completed">&#9679; Completed</div>
+        <div class="agent-time">Last: 8:00 AM today</div>
+      </div>
+      <div class="agent-card">
+        <div class="agent-cost">$1.89/mo</div>
+        <div class="agent-icon">&#128295;</div>
+        <div class="agent-name">TECHNICAL SEO</div>
+        <div class="agent-status completed">&#9679; Completed</div>
+        <div class="agent-time">Last: 9:00 AM today</div>
+      </div>
+      <div class="agent-card highlight">
+        <div class="agent-cost">$4.15/mo</div>
+        <div class="agent-icon">&#128230;</div>
+        <div class="agent-name">PRODUCT OPTIMIZER</div>
+        <div class="agent-status awaiting">&#9679; Awaiting Approval</div>
+        <div class="agent-time">10:00 AM</div>
+      </div>
+      <div class="agent-card">
+        <div class="agent-cost">$5.60/mo</div>
+        <div class="agent-icon">&#9997;</div>
+        <div class="agent-name">CONTENT WRITER</div>
+        <div class="agent-status running">&#9679; Running...</div>
+        <div class="agent-time">Started: 10:15 AM</div>
+      </div>
+      <div class="agent-card">
+        <div class="agent-cost">$2.98/mo</div>
+        <div class="agent-icon">&#128065;</div>
+        <div class="agent-name">COMPETITOR SPY</div>
+        <div class="agent-status completed">&#9679; Completed</div>
+        <div class="agent-time">Last: Mon 10:00 AM</div>
+      </div>
+      <div class="agent-card">
+        <div class="agent-cost">$1.50/mo</div>
+        <div class="agent-icon">&#128200;</div>
+        <div class="agent-name">ANALYTICS REPORTER</div>
+        <div class="agent-status idle">&#9679; Idle</div>
+        <div class="agent-time">Next: Sunday 6 PM</div>
+      </div>
+      <div class="agent-card">
+        <div class="agent-cost">$2.20/mo</div>
+        <div class="agent-icon">&#127919;</div>
+        <div class="agent-name">MISSION COORDINATOR</div>
+        <div class="agent-status monitoring">&#9679; Monitoring</div>
+        <div class="agent-time">Always active</div>
+      </div>
+    </section>
+
+    <!-- Pending Approvals & Live Event Feed -->
+    <section class="middle-row">
+      <div class="panel approvals-panel">
+        <div class="panel-header">
+          <h2>&#128203; Pending Approvals</h2>
+          <span class="badge pending-badge">2 pending</span>
+        </div>
+        <div class="approval-card">
+          <div class="approval-header">
+            <span class="approval-agent">&#128230; product_optimizer</span>
+            <span class="approval-time">22 min ago</span>
+          </div>
+          <p class="approval-desc">Update meta titles for 5 underperforming products to improve CTR in search results</p>
+          <div class="approval-changes">
+            <div class="change-item"><span class="change-old">Blue Widget</span> &rarr; Blue Widget | Premium Quality | Free Shipping</div>
+            <div class="change-item"><span class="change-old">Red Gadget</span> &rarr; Red Gadget &ndash; Best Price Guaranteed | Shop Now</div>
+            <div class="change-item"><span class="change-old">Green Thing</span> &rarr; Eco-Friendly Green Thing | Sustainable Choice</div>
+            <div class="change-more">+ 2 more changes...</div>
+          </div>
+          <div class="approval-actions">
+            <button class="btn btn-approve">&#10004; Approve All</button>
+            <button class="btn btn-reject">&#10008; Reject</button>
+            <button class="btn btn-preview">&#128196; Full Preview</button>
+          </div>
+        </div>
+        <div class="approval-card">
+          <div class="approval-header">
+            <span class="approval-agent">&#9997; content_writer</span>
+            <span class="approval-time">12 min ago</span>
+          </div>
+          <p class="approval-desc">Publish blog post: "10 Best Eco-Friendly Alternatives for Your Home in 2025" (1,847 words, targeting keyword: "eco-friendly home products")</p>
+          <div class="approval-meta">
+            <div>&#128196; Title: 10 Best Eco-Friendly Alternatives for Your Home in 2025</div>
+            <div>&#128221; Meta: Discover the top eco-friendly products that save money and help the planet. Expert-reviewed picks for 2025.</div>
+            <div>&#128209; Word count: 1,847</div>
+            <div>&#127919; Target keyword: "eco-friendly home products" (vol: 2,400)</div>
+            <div>&#128279; Internal links: 4 product links included</div>
+          </div>
+          <div class="approval-actions">
+            <button class="btn btn-approve">&#10004; Approve All</button>
+            <button class="btn btn-reject">&#10008; Reject</button>
+            <button class="btn btn-preview">&#128196; Full Preview</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel feed-panel">
+        <div class="panel-header">
+          <h2>&#128246; Live Event Feed</h2>
+          <span class="badge live-badge">&#9679; LIVE</span>
+        </div>
+        <div class="feed-list">
+          <div class="feed-item">
+            <span class="feed-time">10:15:03</span>
+            <span class="feed-text"><span class="feed-agent blue">content_writer</span> awaiting approval &ndash; "Publish blog post: 10 Best Eco-Friendly..."</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">10:14:58</span>
+            <span class="feed-text"><span class="feed-agent blue">content_writer</span> started &ndash; writing blog post from keyword research</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">10:14:55</span>
+            <span class="feed-text">&#9889; <span class="feed-agent purple">workflow</span> triggered content_writer &larr; keyword_researcher completed</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">10:00:00</span>
+            <span class="feed-text"><span class="feed-agent orange">product_optimizer</span> awaiting approval &ndash; update meta titles for 5 products</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">09:00:31</span>
+            <span class="feed-text">&#128308; <span class="feed-agent red">technical_seo</span> completed ($0.042) &ndash; found 3 broken links, 12 missing alt tags</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">09:00:01</span>
+            <span class="feed-text"><span class="feed-agent red">technical_seo</span> started &ndash; running daily audit</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">08:00:15</span>
+            <span class="feed-text"><span class="feed-agent gray">rank_tracker</span> completed ($0.053) &ndash; 3 keywords improved, 1 dropped</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">08:00:15</span>
+            <span class="feed-text">&#128200; Rankings: "blue widget" #12&rarr;#9 &#9650; | "red gadget" #8&rarr;#7 &#9650; | "green thing" #15&rarr;#18 &#9660;</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">06:00:22</span>
+            <span class="feed-text"><span class="feed-agent green">keyword_researcher</span> completed ($0.051) &ndash; found 18 new opportunities</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">06:00:05</span>
+            <span class="feed-text"><span class="feed-agent green">keyword_researcher</span> started &ndash; daily keyword research</span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">06:00:00</span>
+            <span class="feed-text">&#128197; Schedule triggered <span class="feed-agent green">keyword_researcher</span></span>
+          </div>
+          <div class="feed-item">
+            <span class="feed-time">06:00:00</span>
+            <span class="feed-text">&#10084; Health check &ndash; uptime: 14h 32m | mem: 124MB | all systems nominal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Monthly Budget & Recent Agent Runs -->
+    <section class="middle-row">
+      <div class="panel budget-panel">
+        <div class="panel-header">
+          <h2>&#128176; Monthly Budget</h2>
+          <span class="budget-total">$23.84 / $100.00</span>
+        </div>
+        <div class="budget-bar-container">
+          <div class="budget-bar" style="width: 23.84%"></div>
+        </div>
+        <div class="budget-scale">
+          <span>$0</span><span>$25</span><span>$50</span><span>$75</span><span>$100</span>
+        </div>
+        <div class="budget-list">
+          <div class="budget-item">
+            <span class="budget-agent">&#9997; content_writer</span>
+            <div class="budget-item-bar"><div class="bar blue" style="width: 56%"></div></div>
+            <span class="budget-amount">$5.60</span>
+          </div>
+          <div class="budget-item">
+            <span class="budget-agent">&#128230; product_optimizer</span>
+            <div class="budget-item-bar"><div class="bar orange" style="width: 41.5%"></div></div>
+            <span class="budget-amount">$4.15</span>
+          </div>
+          <div class="budget-item">
+            <span class="budget-agent">&#128273; keyword_researcher</span>
+            <div class="budget-item-bar"><div class="bar green" style="width: 34.2%"></div></div>
+            <span class="budget-amount">$3.42</span>
+          </div>
+          <div class="budget-item">
+            <span class="budget-agent">&#128065; competitor_spy</span>
+            <div class="budget-item-bar"><div class="bar red" style="width: 29.8%"></div></div>
+            <span class="budget-amount">$2.98</span>
+          </div>
+          <div class="budget-item">
+            <span class="budget-agent">&#127919; coordinator</span>
+            <div class="budget-item-bar"><div class="bar crimson" style="width: 22%"></div></div>
+            <span class="budget-amount">$2.20</span>
+          </div>
+          <div class="budget-item">
+            <span class="budget-agent">&#128202; rank_tracker</span>
+            <div class="budget-item-bar"><div class="bar blue" style="width: 21.8%"></div></div>
+            <span class="budget-amount">$2.18</span>
+          </div>
+          <div class="budget-item">
+            <span class="budget-agent">&#128295; technical_seo</span>
+            <div class="budget-item-bar"><div class="bar orange" style="width: 18.9%"></div></div>
+            <span class="budget-amount">$1.89</span>
+          </div>
+          <div class="budget-item">
+            <span class="budget-agent">&#128200; analytics</span>
+            <div class="budget-item-bar"><div class="bar red" style="width: 15%"></div></div>
+            <span class="budget-amount">$1.50</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel runs-panel">
+        <div class="panel-header">
+          <h2>&#128203; Recent Agent Runs</h2>
+          <span class="runs-period">Last 24 hours</span>
+        </div>
+        <table class="runs-table">
+          <thead>
+            <tr>
+              <th>AGENT</th>
+              <th>STATUS</th>
+              <th>DURATION</th>
+              <th>COST</th>
+              <th>TIME</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="agent-dot blue"></span>content_writer</td>
+              <td><span class="status-badge running">&#9679; Running</span></td>
+              <td>17m 12s...</td>
+              <td>$0.089</td>
+              <td>10:15 AM</td>
+            </tr>
+            <tr>
+              <td><span class="agent-dot orange"></span>product_optimizer</td>
+              <td><span class="status-badge waiting">&#9679; Waiting</span></td>
+              <td>32m...</td>
+              <td>$0.067</td>
+              <td>10:00 AM</td>
+            </tr>
+            <tr>
+              <td><span class="agent-dot red"></span>technical_seo</td>
+              <td><span class="status-badge done">&#10004; Done</span></td>
+              <td>30.4s</td>
+              <td>$0.042</td>
+              <td>9:00 AM</td>
+            </tr>
+            <tr>
+              <td><span class="agent-dot gray"></span>rank_tracker</td>
+              <td><span class="status-badge done">&#10004; Done</span></td>
+              <td>14.8s</td>
+              <td>$0.053</td>
+              <td>8:00 AM</td>
+            </tr>
+            <tr>
+              <td><span class="agent-dot green"></span>keyword_researcher</td>
+              <td><span class="status-badge done">&#10004; Done</span></td>
+              <td>17.2s</td>
+              <td>$0.051</td>
+              <td>6:00 AM</td>
+            </tr>
+            <tr>
+              <td><span class="agent-dot purple"></span>analytics_reporter</td>
+              <td><span class="status-badge done">&#10004; Done</span></td>
+              <td>45.1s</td>
+              <td>$0.078</td>
+              <td>Yesterday 6 PM</td>
+            </tr>
+            <tr>
+              <td><span class="agent-dot teal"></span>competitor_spy</td>
+              <td><span class="status-badge done">&#10004; Done</span></td>
+              <td>38.7s</td>
+              <td>$0.095</td>
+              <td>Mon 10 AM</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Bottom Row: Schedule, SEO Performance, Keyword Movements -->
+    <section class="bottom-row">
+      <div class="panel schedule-panel">
+        <div class="panel-header">
+          <h2>&#128197; Today's Schedule</h2>
+          <span class="panel-subtitle">Wednesday</span>
+        </div>
+        <div class="schedule-list">
+          <div class="schedule-item">
+            <span class="schedule-time">6:00 AM</span>
+            <span class="schedule-agent">&#128273; Keyword Researcher</span>
+            <span class="status-badge done">&#10004; Done</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">8:00 AM</span>
+            <span class="schedule-agent">&#128202; Rank Tracker</span>
+            <span class="status-badge done">&#10004; Done</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">9:00 AM</span>
+            <span class="schedule-agent">&#128295; Technical SEO</span>
+            <span class="status-badge done">&#10004; Done</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-time">10:00 AM</span>
+            <span class="schedule-agent">&#128230; Product Optimizer</span>
+            <span class="status-badge waiting">&#9679; Waiting</span>
+          </div>
+          <div class="schedule-item dimmed">
+            <span class="schedule-time">—</span>
+            <span class="schedule-agent">No more tasks today</span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel seo-panel">
+        <div class="panel-header">
+          <h2>&#127793; SEO Performance</h2>
+          <span class="panel-subtitle">This week</span>
+        </div>
+        <div class="seo-stats">
+          <div class="seo-row">
+            <span>Keywords Tracked</span>
+            <span class="seo-val">247</span>
+          </div>
+          <div class="seo-row">
+            <span>Avg. Position</span>
+            <span class="seo-val">18.4 <span class="change-up">(&#9650; 2.1)</span></span>
+          </div>
+          <div class="seo-row">
+            <span>Top 10 Keywords</span>
+            <span class="seo-val">12 <span class="change-up">(&#9650; 3)</span></span>
+          </div>
+          <div class="seo-row">
+            <span>Top 3 Keywords</span>
+            <span class="seo-val">4 <span class="change-up">(&#9650; 1)</span></span>
+          </div>
+          <div class="seo-row">
+            <span>Pages Optimized</span>
+            <span class="seo-val">34 / 89</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel keywords-panel">
+        <div class="panel-header">
+          <h2>&#11014; Top Keyword Movements</h2>
+          <span class="panel-subtitle">Today</span>
+        </div>
+        <div class="keyword-list">
+          <div class="keyword-row">
+            <span class="keyword-text">"blue widgets for home"</span>
+            <span class="keyword-change up">#12 &rarr; #9 (&#9650;3)</span>
+          </div>
+          <div class="keyword-row">
+            <span class="keyword-text">"best red gadget 2025"</span>
+            <span class="keyword-change up">#8 &rarr; #7 (&#9650;1)</span>
+          </div>
+          <div class="keyword-row">
+            <span class="keyword-text">"eco friendly products"</span>
+            <span class="keyword-change up">#24 &rarr; #19 (&#9650;5)</span>
+          </div>
+          <div class="keyword-row">
+            <span class="keyword-text">"buy green thing online"</span>
+            <span class="keyword-change down">#15 &rarr; #18 (&#9660;3)</span>
+          </div>
+          <div class="keyword-row">
+            <span class="keyword-text">"purple stuff reviews"</span>
+            <span class="keyword-change down">#31 &rarr; #27 (&#9650;4)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
