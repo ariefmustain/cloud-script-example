@@ -1,0 +1,6 @@
+# Google API credentials - JANGAN diupload ke GitHub
+credentials.json
+token.json
+
+# Folder hasil download invoice
+tanzil_invoices/
