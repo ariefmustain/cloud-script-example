@@ -1,0 +1,25 @@
+{
+  "name": "ai-employee-orchestrator",
+  "version": "1.0.0",
+  "description": "Orchestrator for AI Employee Framework — uses Claude Code CLI OAuth, no API key needed",
+  "main": "index.js",
+  "scripts": {
+    "start":          "node index.js",
+    "session":        "node index.js --mode=session",
+    "weekly-debrief": "node index.js --mode=weekly-debrief",
+    "triage":         "node index.js --mode=triage",
+    "strategist":     "node index.js --member=strategist",
+    "analyst":        "node index.js --member=analyst",
+    "closer":         "node index.js --member=closer",
+    "content":        "node index.js --member=content-engine",
+    "support":        "node index.js --member=support-agent",
+    "builder":        "node index.js --member=builder",
+    "research":       "node index.js --member=research-scout",
+    "finance":        "node index.js --member=finance-monitor"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["claude", "ai-agents", "orchestrator"],
+  "license": "MIT"
+}
